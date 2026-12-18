@@ -1,0 +1,13 @@
+[
+    {
+        "id": "first-entry",
+        "title": "First Entry",
+        "date": "2026-12-18",
+        "category": "Journal",
+        "excerpt": "A quiet corner of the internet to think out loud.",
+        "content": [
+            "Welcome to Quiet Notes. This is a read-only space for essays, journal entries, and notes worth keeping.",
+            "New entries are published directly from my own machine, keeping the live site fast, simple, and free from trackers."
+        ]
+    }
+]
